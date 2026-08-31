@@ -75,7 +75,7 @@ const skills = [
         {/* Card Instagram */}
         <Col md={6} lg={2}>
                 <a
-              href="https://www.instagram.com/diazzgirgani_?igsh=MWJpNnVkMDVqendzMw=="
+              href="https://www.instagram.com/dzgrn_/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-decoration-none text-dark d-block"

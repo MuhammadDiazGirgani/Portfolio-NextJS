@@ -139,40 +139,6 @@ export default function Projects() {
         <Col md={4} className="mb-4">
           <Card className="h-100 shadow border-0 rounded-4 overflow-hidden position-relative">
             <a
-              href="https://drive.google.com/drive/folders/1wMdH0P-4sqMfFFntvBf90gMO923vautq?usp=sharing"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-decoration-none text-dark d-block"
-            >
-              <Image
-                src="/newsapp.jpg"
-                alt="NewsApp"
-                width={400}
-                height={300}
-                className="w-100"
-              />
-              <div className="p-3">
-                <h3 className="fw-bold fs-5">NewsApp</h3>
-                <p className="text-muted">
-                   NewsApp is a simple mobile application built for personal use to access news quickly while practicing React Native skills. It fetches news from public repositories, with features like dark mode, adjustable text size, and category-based search. Developed using Expo React Native and styled with React Native StyleSheet.
-                </p>
-              </div>
-            </a>
-            <a
-              href="https://github.com/MuhammadDiazGirgani/NewsApp-React-Native"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="position-absolute bottom-0 end-0 m-2 text-dark"
-            >
-              <FaGithub size={30} />
-            </a>
-          </Card>
-        </Col>
-
-        {/* Card 6 */}
-        <Col md={4} className="mb-4">
-          <Card className="h-100 shadow border-0 rounded-4 overflow-hidden position-relative">
-            <a
               href="https://drive.google.com/drive/folders/1XHlHzkf8feQh59ancz7nuK2eGlRWQMSM?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
@@ -194,6 +160,43 @@ export default function Projects() {
             </a>
             <a
               href="https://github.com/MuhammadDiazGirgani/WeatherApp-React-Native"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="position-absolute bottom-0 end-0 m-2 text-dark"
+            >
+              <FaGithub size={30} />
+            </a>
+          </Card>
+        </Col>
+        {/* Card 6 */}
+        <Col md={4} className="mb-4">
+          <Card className="h-100 shadow border-0 rounded-4 overflow-hidden position-relative">
+            <a
+              href="https://taradivaksa-digital-invitation.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-decoration-none text-dark d-block"
+            >
+              <Image
+                src="/taradivaksa.png"
+                alt="GuitarVaultStore"
+                width={400}
+                height={200}
+                className="w-100"
+              />
+              <div className="p-3">
+                <h3 className="fw-bold fs-5">Digital Invitation</h3>
+                <p className="text-muted">
+                            Taradivaksa Digital Invitation is my digital invitation service
+          website that provides customizable wedding, birthday, and
+          circumcision invitation templates. It features template catalogs,
+          service information, pricing, and direct customer contact. The
+          website was developed using HTML, CSS, and Javascript.
+                </p>
+              </div>
+            </a>
+            <a
+              href="https://github.com/MuhammadDiazGirgani/Taradivaksa-Digital-Invitation"
               target="_blank"
               rel="noopener noreferrer"
               className="position-absolute bottom-0 end-0 m-2 text-dark"
