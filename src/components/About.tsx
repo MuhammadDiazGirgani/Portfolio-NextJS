@@ -55,42 +55,53 @@ and grow as a developer.
   <Card className="bg-white shadow rounded-5 h-100 p-4">
     <h1 className="fw-bold mb-4">My Experience</h1>
 
-    {/* Upwork */}
+    {/* Taradivaksa */}
     <div className="mb-3">
       <div className="d-flex justify-content-between">
-        <h5 className="fw-bold mb-1">Upwork – Freelance Frontend Developer</h5>
-        <span className="text-muted">(2023)</span>
+        <h5 className="fw-bold mb-1">
+          Taradivaksa – Freelance Web Developer
+        </h5>
+        <span className="text-muted">(2026 – Present)</span>
       </div>
       <p className="mb-1">
-        Developed small to medium-scale projects for international clients using React.js and Next.js.
+        Developed and customized digital invitation websites for clients using
+        HTML, CSS, and JavaScript.
       </p>
-      <p className="mb-0">Focused on building responsive UI and integrating REST APIs.</p>
+      <p className="mb-0">
+        Managed website development, template customization, deployment, and
+        customer requirements.
+      </p>
     </div>
 
     {/* Studi Independent */}
-    <div className="mb-3">
-      <div className="d-flex justify-content-between">
-        <h5 className="fw-bold mb-1">Binar Academy – Frontend Development</h5>
-        <span className="text-muted">(2023)</span>
-      </div>
-      <p className="mb-0">
-        Learned and practiced modern frontend technologies (React.js, Tailwind CSS, GitHub Collaboration).
-      </p>
-    </div>
 
-    {/* PT Exempli Gratia */}
-    <div>
+  <div className="mb-3">
       <div className="d-flex justify-content-between">
-        <h5 className="fw-bold mb-1">PT Exempli Gratia – Frontend Developer Intern</h5>
+        <h5 className="fw-bold mb-1">
+          PT Exempli Gratia – Frontend Developer Intern
+        </h5>
         <span className="text-muted">(2024)</span>
       </div>
       <p className="mb-0">
-        Assisted in developing internal web applications using Next.js and MongoDB, and optimized UI/UX performance.
+        Assisted in developing internal web applications using Next.js and
+        MongoDB, and optimized UI/UX performance.
+      </p>
+    </div>
+    {/* PT Exempli Gratia */}
+    <div className="mb-3">
+      <div className="d-flex justify-content-between">
+        <h5 className="fw-bold mb-1">
+          Binar Academy – Frontend Development
+        </h5>
+        <span className="text-muted">(2023)</span>
+      </div>
+      <p className="mb-0">
+        Learned and practiced modern frontend technologies (React.js, Tailwind
+        CSS, GitHub Collaboration).
       </p>
     </div>
   </Card>
 </Col>
-
 
 
       </Row>
