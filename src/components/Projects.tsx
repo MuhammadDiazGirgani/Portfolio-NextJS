@@ -24,9 +24,9 @@ export default function Projects() {
                 className="w-100"
               />
               <div className="p-3">
-                <h3 className="fw-bold fs-5">Turnedin</h3>
+                <h3 className="fw-bold fs-5">Kawalu.id</h3>
                 <p className="text-muted">
-                   Turnedin is a web application designed for university students working on theses or coursework. It includes plagiarism checking, AI content detection, document revision, paraphrasing, and translation services. This project was developed during my internship at PT Exempli Gratia, where I worked as a frontend developer using EJS and Bootstrap CSS alongside a team.
+                   Kawalu.id is a web application designed for university students working on theses or coursework. It includes plagiarism checking, AI content detection, document revision, paraphrasing, and translation services. This project was developed during my internship at PT Exempli Gratia, where I worked as a frontend developer using EJS and Bootstrap CSS alongside a team.
                 </p>
               </div>
             </a>
